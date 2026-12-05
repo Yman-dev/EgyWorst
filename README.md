@@ -4,7 +4,7 @@
 
 <p align="center">
   A simple movie and TV show streaming site built with plain HTML, CSS and JavaScript.<br>
-  Made by university students for our <strong>Web Systems</strong> project.
+  Made by university students for our <strong>Web And Networks</strong> project.
 </p>
 
 ---
@@ -14,7 +14,7 @@
 **For viewers**
 - Browse the full catalog of movies and shows as a poster grid
 - Search by title, genre, cast or tag
-- Filter by tag (Action, Anime, Comedy, ...) with one click
+- Filter by tag (Action, Drama, Comedy, ...) with one click
 - Watch page with a built-in video player
 - Shows have an **Episodes** grid: numbered buttons per season, season tabs, Previous / Next buttons, and auto-play of the next episode
 - Poster, description, cast, genre, year and tags shown under the player
@@ -104,13 +104,8 @@
 - User accounts and favorites
 
 ## Team
-
-Add your names here.
-
-- Name 1
-- Name 2
-- Name 3
-
-## License
-
-Add a license here (for example MIT) or note that this is a student project for educational use.
+Mostafa Ibrahim 692400397
+Kamal Mostafa 692400406
+Yahia Osama 692400539
+Ahmed Amir 692400398
+Gerges Remon 692400414
