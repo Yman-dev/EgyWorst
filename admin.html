@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Admin Dashboard | EGYWORST</title>
+  <link rel="icon" type="image/png" href="images/favicon.png">
   <link rel="stylesheet" href="style.css">
   <style>
     select {
@@ -29,7 +30,7 @@
 <body>
   <header>
     <nav aria-label="Main navigation">
-      <a class="brand" href="index.html">EGYWORST</a>
+      <a class="brand" href="index.html" aria-label="EgWorst home"><img class="brand-title" src="images/title.png" alt="EgWorst"></a>
       <a href="movies.html">Movies</a>
       <a href="admin-login.html">Admin Login</a>
     </nav>
@@ -88,6 +89,12 @@
           </div>
           <label for="path-pattern">Episode MP4 path pattern</label>
           <input id="path-pattern" placeholder="videos/my-show/S{season2}E{ep2}.mp4">
+          <label for="season-folder">Choose Season Folder</label>
+          <input id="season-folder" type="file" webkitdirectory>
+
+          <label for="episode-paths">Episode file paths</label>
+          <textarea id="episode-paths" rows="5"
+          placeholder="The episode paths will appear here"></textarea>
           <p class="hint muted">
             Use <code>{ep}</code> where the episode number goes (<code>{ep2}</code> = 01, 02...)
             and <code>{season}</code> / <code>{season2}</code> for the season.
